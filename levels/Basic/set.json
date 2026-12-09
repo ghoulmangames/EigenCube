@@ -1,0 +1,13 @@
+{
+	"description": "Line sums, slice turns, and a necessary setback.",
+	"format": "eigencube_level_set",
+	"id": "basic",
+	"levels": [
+		"BA1001",
+		"BA1002",
+		"BA1003"
+	],
+	"name": "Basic",
+	"order": 1,
+	"version": 1
+}

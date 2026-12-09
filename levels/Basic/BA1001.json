@@ -1,0 +1,153 @@
+{
+	"analysis": {
+		"deceptive_move_list": [],
+		"deceptive_moves": 0.0,
+		"examined_states": 2.0,
+		"forced_first_regression": false,
+		"forced_regression": false,
+		"local_trap": false,
+		"metric_status": {
+			"deceptive_moves": "exact",
+			"forced_first_regression": "exact",
+			"forced_regression": "exact",
+			"local_trap": "exact",
+			"minimum_moves": "exact",
+			"optimal_first_moves": "exact",
+			"visible_error": "exact"
+		},
+		"minimum_moves": 1.0,
+		"optimal_first_move_list": [
+			{
+				"axis": "X",
+				"dir": -1.0,
+				"layer": 0.0
+			},
+			{
+				"axis": "X",
+				"dir": -1.0,
+				"layer": 1.0
+			}
+		],
+		"optimal_first_moves": 2.0,
+		"solution": [
+			{
+				"axis": "X",
+				"dir": -1.0,
+				"layer": 0.0
+			}
+		],
+		"solution_moves": [
+			{
+				"axis": "X",
+				"dir": -1.0,
+				"layer": 0.0
+			}
+		],
+		"solvable": true,
+		"state_hash": "8622d3a611e0a6262eea5489f0010a7eae7eed3dbcb29d463e57fc2e6b268e36",
+		"status": "exact",
+		"visible_error": 4.0
+	},
+	"analysis_valid": true,
+	"cells": [
+		{
+			"coord": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"value": "0"
+		},
+		{
+			"coord": [
+				0.0,
+				0.0,
+				1.0
+			],
+			"value": "1"
+		},
+		{
+			"coord": [
+				0.0,
+				1.0,
+				0.0
+			],
+			"value": "1"
+		},
+		{
+			"coord": [
+				0.0,
+				1.0,
+				1.0
+			],
+			"value": "0"
+		},
+		{
+			"coord": [
+				1.0,
+				0.0,
+				0.0
+			],
+			"value": "0"
+		},
+		{
+			"coord": [
+				1.0,
+				0.0,
+				1.0
+			],
+			"value": "1"
+		},
+		{
+			"coord": [
+				1.0,
+				1.0,
+				0.0
+			],
+			"value": "1"
+		},
+		{
+			"coord": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"value": "0"
+		}
+	],
+	"format": "eigencube_level",
+	"id": "BA1001",
+	"name": "Binary first turn",
+	"revision": 1.0,
+	"ruleset": {
+		"built_in": false,
+		"cell_values": {
+			"places": 0.0,
+			"type": "integer"
+		},
+		"dimension": 3.0,
+		"generator": "latin_sum",
+		"id": "basic_2_addition",
+		"max_value": 1.0,
+		"min_value": 0.0,
+		"name": "Binary first turn",
+		"operation": "addition",
+		"rules": [
+			{
+				"id": "equal_line_sum",
+				"target_visibility": "shown"
+			}
+		],
+		"size": 2.0,
+		"version": 1.0
+	},
+	"solution_moves": [
+		{
+			"axis": "X",
+			"dir": -1.0,
+			"layer": 0.0
+		}
+	],
+	"target": "1",
+	"version": 2.0
+}
